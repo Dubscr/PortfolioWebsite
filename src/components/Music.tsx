@@ -220,7 +220,7 @@ function useVisualizer(
         const index = Math.floor(Math.pow(col / columns, 1.6) * samples.length * 0.8);
         const lit = Math.round((samples[index] / 255) * rows);
         for (let row = 0; row < rows; row++) {
-          context.fillStyle = row < lit ? color : "rgba(255,255,255,.08)";
+          context.fillStyle = row < lit ? color : "rgba(255,255,255,.06)";
           context.fillRect(col * (cell + gap), height - (row + 1) * (cell + gap) + gap, cell, cell);
         }
       }

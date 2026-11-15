@@ -55,7 +55,7 @@ function MurderGame() {
           <span className="role__face">
             <small>Round start</small>
             <b>Your role</b>
-            <small>Tap to peek</small>
+            <span className="role__cta">Tap to peek</span>
           </span>
           <span className="role__face role__face--back">
             <img {...shotImageProps(roleShot)} sizes={SHOT_SIZES} />

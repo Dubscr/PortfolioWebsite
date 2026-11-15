@@ -6,8 +6,8 @@ export const tagline = "I make games, music and videos.";
 
 export const highlights = [
   { href: "#games", value: "150,000+", label: "game downloads" },
-  { href: "#music", value: "Age 11", label: "when I started making music" },
-  { href: "#videos", value: "2018", label: "when I started on YouTube" },
+  { href: "#music", value: "Age 11", label: "started making music" },
+  { href: "#videos", value: "2018", label: "started on YouTube" },
 ];
 
 export const gamesIntro =
@@ -64,7 +64,7 @@ export const tracks: Track[] = [
   {
     id: "jazz",
     title: "Jazz Example",
-    label: "jazz?? example",
+    label: "jazz example",
     note: "Not really jazz. I just thought it was a funny name.",
     src: "/jazzexample.flac",
     color: "#d92463",

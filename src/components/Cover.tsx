@@ -7,7 +7,7 @@ export function Cover() {
 
   return (
     <section className="cover" id="top">
-      <div className="wrap">
+      <div className="wrap cover__inner">
         <div className="cover__mast">
           <Ghost id="cover" className="ghost--mast" />
           <h1 className="masthead">
@@ -18,22 +18,23 @@ export function Cover() {
 
         <div className="cover__row">
           <p className="tagline">{tagline}</p>
-          <ul className="highlights">
-            {highlights.map((item) => (
-              <li key={item.href}>
-                <a href={item.href}>
-                  <b>{item.value}</b> {item.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-          <p className="scrawl cover__hint">psst, {TOTAL_GHOSTS} ghosts are hiding on this page</p>
           <a ref={burstRef} className="burst" href="#games">
             <span>
               <b>Free!</b>
               both games
             </span>
           </a>
+          <ul className="highlights">
+            {highlights.map((item) => (
+              <li key={item.href}>
+                <a href={item.href}>
+                  <b>{item.value}</b>
+                  <span>{item.label}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="scrawl cover__hint">psst, {TOTAL_GHOSTS} ghosts are hiding on this page</p>
         </div>
       </div>
     </section>
